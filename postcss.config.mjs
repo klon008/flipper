@@ -1,8 +1,8 @@
-/** @type {import('postcss-load-config').Config} */
-// const config = {
-//   plugins: {
-//     tailwindcss: {},
-//   },
-// };
-
-// export default config;
+export default {
+  plugins: {
+    '@tailwindcss/postcss': {
+      // опционально: путь к вашему tailwind.config.js
+      config: './tailwind.config.js',
+    },
+  },
+}

@@ -1,4 +1,5 @@
 import type {Config} from 'tailwindcss';
+// const tailwindcssAnimate = (await import('tailwindcss-animate')).default;
 
 export default {
   darkMode: ['class'],
@@ -100,5 +101,5 @@ export default {
       },
     },
   },
-  plugins: [require('tailwindcss-animate')],
+  plugins: [],
 } satisfies Config;

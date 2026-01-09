@@ -93,6 +93,7 @@ export function GameBoard() {
 
   return (
     <div className="flex flex-col items-center justify-center min-h-screen bg-background p-4 font-body antialiased">
+      
       <header className="text-center mb-8">
         <h1 className="text-5xl md:text-6xl font-headline font-bold mb-2">
           Matrix Flipper
@@ -114,7 +115,7 @@ export function GameBoard() {
             >
               <Button
                 onClick={() => handleCellClick(r_idx, c_idx)}
-                className="w-full h-full text-3xl md:text-4xl transition-all duration-300 ease-in-out transform hover:scale-105 active:scale-95 focus:ring-2 focus:ring-accent focus:ring-offset-2"
+                className="cursor-pointer w-full h-full text-3xl md:text-4xl transition-all duration-300 ease-in-out transform hover:scale-105 active:scale-95 focus:ring-2 focus:ring-accent focus:ring-offset-2"
                 variant={cell === EMOJI_CHECK ? "default" : "secondary"}
                 aria-label={`Cell at row ${
                   r_idx + 1
@@ -132,7 +133,7 @@ export function GameBoard() {
         )}
       </div>
 
-      <Button onClick={resetGame} className="mt-8" size="lg">
+      <Button onClick={resetGame} className="cursor-pointer mt-8" size="lg">
         Reset Game
       </Button>
 
